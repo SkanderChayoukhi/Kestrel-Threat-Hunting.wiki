@@ -50,3 +50,5 @@ A complete list is available in the [stix-shifter GitHub repository](https://git
 For a database, a configuration file in YAML format needs to be created at the path specified by the **KESTREL_STIXSHIFTER_CONFIG** environment variable. In this file, we create profiles and link them with the API keys of our different databases. Currently, it seems that Kestrel only supports Elasticsearch, CarbonBlack, and QRadar databases. However, we tried to connect to our bundle locally, and it didn't work. We received an error saying that no configuration was found. 
 We concluded that either the stix-bundle was not available and, therefore, Kestrel was unable to read the configuration and reported that it did not exist, or the environment variable was not functioning.
 
+![Picture](https://github.com/user-attachments/assets/fadd4a93-2d2e-42bb-a027-dd9cd83d965f)
+
