@@ -20,10 +20,10 @@ To test our scripts locally (and their capabilities), we need training data. The
 The following STIX bundles were used for testing the functionality of Kestrel and simulating probable attack logs on a 5G network:
 
 * **dataMessage.json:** A bundle with a single STIX object of the network-traffic type, representing an SMS log (assuming the network can access the IP addresses of connected individuals since Kestrel currently does not support SUPI fields).
-* **dataMessages.json:** A bundle with multiple SMS logs from the same source to test message detection.
+* **dataMessages.json:** A bundle with multiple SMS (with the same specifications as in dataMessage) coming from the same source to test phishing detection based on the number of messages sent by the same user.
 * **logs_splunk.json:** A bundle of real STIX logs from the Splunk SIEM.
 * **labs101.json:** A bundle retrieved from Kestrel’s GitHub, containing many different STIX object types for testing.
-* **logs_sms_999.json:** A plausible SMS log bundle with a STIX object containing a URL and a visible domain name instead of an IP address.
+* **logs_sms_999.json:** A bundle with a STIX object of an SMS, more plausible without an IP address but with a URL and a clear, unsubtle domain name.
 
 **Validation: To check if a STIX bundle complies with STIX specifications, you can use a tool from the [stix-shifter GitHub repository](https://github.com/opencybersecurityalliance/stix-shifter):**
 
@@ -43,7 +43,8 @@ Stix-shifter supports many databases and can automatically convert logs into STI
 
 Alertflex, ArcSight, AWS Athena, AWS Cloud Watch Logs, AWS GuardDuty
 Azure Log Analytics, Azure Sentinels, BigFix, CarbonBlack
-Cisco Secure Email, Crowdstrike, CyberReason, QRadar, Elastic ECS
+Cisco Secure Email, Crowdstrike, CyberReason, QRadar, Elastic ECS ...
+
 A complete list is available in the [stix-shifter GitHub repository](https://github.com/opencybersecurityalliance/stix-shifter/tree/develop/stix_shifter_modules).
 
 
