@@ -1,6 +1,4 @@
-Welcome to the Kestrel-Threat-Hunting wiki!
-
-# Installation And Setup : 
+# Kestrel
 
 ## To install and setup Kestrel:
 ### You can refer to the official kestrel's documentation for a detailed [guide](https://kestrel.readthedocs.io/en/stable/installation/index.html)
