@@ -2,7 +2,8 @@
 
 
 
-## [The commented notebook]({
+## [The commented notebook]
+{
  "cells": [
   {
    "cell_type": "markdown",
@@ -1014,7 +1015,7 @@
  },
  "nbformat": 4,
  "nbformat_minor": 5
-})
+}
 
 ## [The commented python_test](kestrel/pythontest.ipynb)
 
